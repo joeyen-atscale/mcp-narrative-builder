@@ -1,1 +1,0 @@
-/Users/jsy/Documents/projects/mcp-narrative-builder/target/release/libmcp_narrative_builder.rlib: /Users/jsy/Documents/projects/mcp-narrative-builder/src/composer.rs /Users/jsy/Documents/projects/mcp-narrative-builder/src/lib.rs /Users/jsy/Documents/projects/mcp-narrative-builder/src/model.rs
