@@ -1,0 +1,13 @@
+{
+  "target": "Total Store Sales",
+  "delta_fraction": -0.12,
+  "evidence_type": "structural",
+  "causal_paths": [
+    {
+      "rank": 1,
+      "path": ["Total Store Sales", "Store Sales Amount"],
+      "corroboration": "corroborated",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "anomalies": [
+    {
+      "measure": "Total Store Sales",
+      "type": "mean_shift",
+      "current_mean": 2033971676.856,
+      "prior_mean": 1800000000.0,
+      "z_score": 5.0,
+      "prior_n": 5,
+      "severity": "high"
+    }
+  ],
+  "cell_outliers": [],
+  "summary": {
+    "total_anomalies": 1,
+    "high_severity": 1
+  }
+}

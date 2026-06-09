@@ -1,0 +1,22 @@
+{
+  "proposals": [
+    {
+      "rank": 1,
+      "strategy": "drill",
+      "rationale": "High cardinality on Store Region; drill to Store State",
+      "mqo": {"type": "drill", "dimension": "Store State"}
+    },
+    {
+      "rank": 2,
+      "strategy": "compare",
+      "rationale": "Compare West vs East to understand the delta",
+      "mqo": {"type": "compare", "values": ["West", "East"]}
+    },
+    {
+      "rank": 3,
+      "strategy": "pivot",
+      "rationale": "Pivot on product category to isolate the anomaly",
+      "mqo": {"type": "pivot", "dimension": "Product Category"}
+    }
+  ]
+}

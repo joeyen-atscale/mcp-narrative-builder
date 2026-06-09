@@ -1,0 +1,32 @@
+{
+  "row_count": 5,
+  "columns": [
+    {"name": "Store Region", "unique_name": "store_region", "dtype": "string"},
+    {"name": "Store State", "unique_name": "store_state", "dtype": "string"},
+    {"name": "Total Store Sales", "unique_name": "total_store_sales", "dtype": "float64"},
+    {"name": "Unit Count", "unique_name": "unit_count", "dtype": "int64"}
+  ],
+  "stats": {
+    "Total Store Sales": {
+      "mean": 2033971676.856,
+      "min": 1200000000.0,
+      "max": 3000000000.0,
+      "sum": 10169858384.28,
+      "distinct": 5
+    },
+    "Unit Count": {
+      "mean": 42000.0,
+      "min": 30000.0,
+      "max": 55000.0,
+      "sum": 210000.0,
+      "distinct": 5
+    }
+  },
+  "sample": [
+    {"Store Region": "West", "Store State": "CA", "Total Store Sales": 3000000000.0, "Unit Count": 55000},
+    {"Store Region": "West", "Store State": "OR", "Total Store Sales": 2500000000.0, "Unit Count": 50000},
+    {"Store Region": "East", "Store State": "NY", "Total Store Sales": 2200000000.0, "Unit Count": 45000},
+    {"Store Region": "South", "Store State": "TX", "Total Store Sales": 1469858384.28, "Unit Count": 35000},
+    {"Store Region": "Midwest", "Store State": "IL", "Total Store Sales": 1000000000.0, "Unit Count": 25000}
+  ]
+}
